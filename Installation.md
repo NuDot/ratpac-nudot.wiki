@@ -4,7 +4,7 @@
     source env.sh (or env.csh)
     scons
 
-## dependencies
+### dependencies
 
 * Geant4
 * ROOT
